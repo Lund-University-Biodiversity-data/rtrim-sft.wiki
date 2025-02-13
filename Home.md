@@ -24,6 +24,8 @@ library(shiny)<br/>
 library(shinythemes)<br/>
 library(DBI)<br/>
 library(pool)<br/>
+library(readxl)<br/>
+library(writexl)<br/>
 library(shinycssloaders)<br/>
 library(rtrim)<br/>
 library(jsonlite)<br/>
